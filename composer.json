@@ -1,0 +1,26 @@
+{
+    "name": "paula/api",
+    "type": "project",
+    "description": "API Rest",
+    "autoload": {
+        "psr-4": {
+            "Paula\\Api\\": "API/",
+            "Model\\" : "Model/",
+            "Controller\\" : "Controller/" 
+        },
+            "files" : [
+                "Config/configuration.php"
+            ]
+    },
+    "authors": [
+        {
+            "name": "PaulaAnacleto",
+            "email": "paulaanacleto15@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": ">=8.0",
+        "ext-mbstring": "*"
+    }
+}
