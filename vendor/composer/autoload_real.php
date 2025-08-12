@@ -38,7 +38,7 @@ class ComposerAutoloaderInit89d33bba01e6074072584bbe63d8811c
             if (empty($GLOBALS['__composer_autoload_files'][$fileIdentifier])) {
                 $GLOBALS['__composer_autoload_files'][$fileIdentifier] = true;
 
-                require $file;
+                //require $file;
             }
         }, null, null);
         foreach ($filesToLoad as $fileIdentifier => $file) {

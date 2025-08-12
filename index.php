@@ -3,28 +3,26 @@
     require_once __DIR__ . '/vendor/autoload.php';
 
     use Controller\UserController;
-
-    //ARMAZENAR O MÉTODO PHP
     $userController = new UserController();
 
+    //ARMAZENAR O MÉTODO PHP
     $method = $_SERVER['REQUEST_METHOD'];
 
     switch ($method) {
         case 'GET':
-           $userController->getUsers();
+            $userController->getUsers();
             break;
         case 'POST':
             $userController->createUser();
             break;
-        
+        case 'PUT':
+            $userController->updateUser();
+            break;
+        case 'DELETE':
+            $userController->deleteUser();
+            break;
         default:
-            echo json_encode(["message" => "Method not allowed"]);
+            echo json_encode(["message" => "Metodo não permitido"]);
             break;
     }
-
-    //if(empty($usuario)) {
-      //  echo "Vazio!";
-    //}
-
-
 ?>
